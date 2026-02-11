@@ -1,0 +1,15 @@
+Employee ID,First Name,Last_Name,AGE,Hire Date,SALARY,Department,email address,active
+101,John,Doe,25,2020-01-15,50000,IT,john@company.com,Yes
+102,Sarah,Smith,30,15/02/2019,60000,HR,sarah@company.com,Yes
+103,,Johnson,28,2021-03-20,55000,IT,mike.j@company.com,No
+104,Mike,,35,10-05-2018,,Finance,mike@company.com,Yes
+105,Emma,Wilson,,,65000,IT,,Yes
+106,David,Brown,40,2019-06-15,70000,,david@company.com,Yes
+107,Lisa,Davis,32,25/08/2020,58000,HR,lisa@company.com,
+108,,Miller,29,2022-01-10,62000,Finance,miller@company.com,Yes
+109,Tom,Anderson,45,05-11-2017,75000,IT,tom@company.com,Yes
+110,Anna,Taylor,27,2021-07-22,53000,HR,anna@company.com,No
+101,John,Doe,25,2020-01-15,50000,IT,john@company.com,Yes
+111,Kate,Moore,33,18/09/2019,64000,Finance,kate@company.com,Yes
+112,Bob,White,38,2018-12-05,68000,IT,bob@company.com,Yes
+113,Jane,Clark,31,30-04-2021,56000,HR,jane@company.com,No

@@ -1,0 +1,14 @@
+OrderID,Product,Region,Quantity,Price,Total_Sales
+1003,Tablet,East,15,1058.5,15877.5
+1042,Laptop,North,14,1082.79,15159.06
+1011,Headphones,North,11,1326.68,14593.48
+1044,Phone,North,9,1496.72,13470.48
+1001,Headphones,North,13,739.29,9610.77
+1022,Monitor,East,7,1364.9,9554.3
+1037,Tablet,North,15,635.56,9533.4
+1002,Monitor,East,9,866.75,7800.75
+1050,Headphones,East,7,969.81,6788.67
+1006,Phone,East,7,832.77,5829.39
+1028,Phone,North,16,288.75,4620.0
+1015,Headphones,North,3,711.98,2135.94
+1038,Monitor,North,14,144.09,2017.26

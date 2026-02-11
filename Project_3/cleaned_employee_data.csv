@@ -1,0 +1,12 @@
+employee_id,first_name,last_name,age,hire_date,salary,department,email_address,active,hire_year,hire_month,hire_quarter,years_with_company
+101,John,Doe,25,2020-01-15,50000,IT,john@company.com,True,2020,1,1,6.1
+102,Sarah,Smith,30,2019-02-15,60000,HR,sarah@company.com,True,2019,2,1,7.0
+103,Unknown,Johnson,28,2021-03-20,55000,IT,mike.j@company.com,False,2021,3,1,4.9
+106,David,Brown,40,2019-06-15,70000,IT,david@company.com,True,2019,6,2,6.7
+107,Lisa,Davis,32,2020-08-25,58000,HR,lisa@company.com,True,2020,8,3,5.5
+108,Unknown,Miller,29,2022-01-10,62000,Finance,miller@company.com,True,2022,1,1,4.1
+109,Tom,Anderson,45,2017-05-11,75000,IT,tom@company.com,True,2017,5,2,8.8
+110,Anna,Taylor,27,2021-07-22,53000,HR,anna@company.com,False,2021,7,3,4.6
+111,Kate,Moore,33,2019-09-18,64000,Finance,kate@company.com,True,2019,9,3,6.4
+112,Bob,White,38,2018-12-05,68000,IT,bob@company.com,True,2018,12,4,7.2
+113,Jane,Clark,31,2021-04-30,56000,HR,jane@company.com,False,2021,4,2,4.8
